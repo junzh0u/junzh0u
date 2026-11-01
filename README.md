@@ -2,7 +2,7 @@
 
 I build, ship, and tinker — for a living and for fun.
 
-Staff software engineer at LinkedIn, on Systems Infrastructure. Before that, 12+ years at Meta on developer infrastructure — RPC frameworks, deployment platforms, and the tooling other engineers depend on.
+Staff software engineer at LinkedIn, on Systems Infrastructure. Before that, 12+ years at Meta on various infrastructure teams, building RPC frameworks, deployment platforms, and the tooling other engineers depend on.
 
 ### Writing
 
